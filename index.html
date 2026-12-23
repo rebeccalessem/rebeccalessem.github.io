@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Rebecca Lessem, Associate Professor of Economics at Carnegie Mellon University's Tepper School of Business." name="description"/>
+<title>Rebecca Lessem | Economics</title>
+<style>
+    :root {
+      --ink: #202124;
+      --muted: #5f6368;
+      --accent: #8b1e3f;
+      --accent-dark: #64152d;
+      --line: #dedede;
+      --paper: #ffffff;
+      --soft: #f6f5f3;
+      --max: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      line-height: 1.62;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover, a:focus { color: var(--accent-dark); }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px 28px 80px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(220px, 330px) minmax(0, 1fr);
+      gap: 54px;
+      align-items: start;
+      padding-bottom: 58px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .portrait {
+      width: 100%;
+      max-width: 330px;
+      height: auto;
+      display: block;
+      border-radius: 2px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.09);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.2;
+      color: #171717;
+    }
+
+    h1 {
+      margin: 0 0 21px;
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 500;
+      letter-spacing: -0.025em;
+    }
+
+    h2 {
+      margin: 0 0 26px;
+      font-size: 2rem;
+      font-weight: 500;
+    }
+
+    h3 {
+      margin: 0 0 16px;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    .intro {
+      max-width: 710px;
+      margin: 0 0 26px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.22rem;
+      line-height: 1.65;
+    }
+
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 17px;
+      border: 1px solid var(--accent);
+      border-radius: 3px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover, .button:focus {
+      color: #fff;
+      background: var(--accent-dark);
+      border-color: var(--accent-dark);
+    }
+
+    .button.secondary {
+      color: var(--accent);
+      background: transparent;
+    }
+
+    .button.secondary:hover, .button.secondary:focus {
+      color: #fff;
+      background: var(--accent);
+    }
+
+    section {
+      scroll-margin-top: 88px;
+      padding: 58px 0 4px;
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .section-label {
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .research-group + .research-group { margin-top: 44px; }
+
+    .paper-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .paper-list li {
+      padding: 0 0 20px;
+      margin: 0 0 20px;
+      border-bottom: 1px solid #ececec;
+    }
+
+    .paper-list li:last-child {
+      margin-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .paper-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+
+    .paper-meta {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .teaching-card, .contact-card {
+      padding: 25px 28px;
+      background: var(--soft);
+      border-left: 4px solid var(--accent);
+    }
+
+    .teaching-card p, .contact-card p { margin: 0; }
+
+    .contact-lines { margin-top: 14px; }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px 28px 40px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 760px) {
+      main { padding-top: 38px; }
+      .hero { grid-template-columns: 1fr; gap: 30px; }
+      .portrait { max-width: 290px; }
+      .section-grid { grid-template-columns: 1fr; gap: 14px; }
+      section { scroll-margin-top: 0; }
+    }
+  </style>
+</head>
+<body>
+<main id="top">
+<div class="hero">
+<img alt="Rebecca Lessem" class="portrait" src="rhlessem.jpg"/>
+<div>
+<p class="eyebrow">Economics · Carnegie Mellon University</p>
+<h1>Rebecca Lessem</h1>
+<p class="intro">
+          I am an Associate Professor of Economics (without tenure) at the Tepper School of Business at Carnegie Mellon University. My research develops and estimates structural models of the labor market, with applications in personnel economics, family economics, and migration. I teach in Tepper's undergraduate business and PhD programs.
+        </p>
+<div aria-label="Contact and curriculum vitae" class="quick-links">
+<a class="button" href="CV.pdf" rel="noopener noreferrer" target="_blank">Download CV</a>
+<a class="button secondary" href="mailto:rlessem@andrew.cmu.edu">rlessem@andrew.cmu.edu</a>
+</div>
+</div>
+</div>
+<section id="research">
+<div class="section-grid">
+<div class="section-label">Research</div>
+<div>
+<div class="research-group">
+<h2>Working papers</h2>
+<ul class="paper-list">
+<li>
+<a class="paper-title" href="LM2026.pdf" rel="noopener noreferrer" target="_blank">Matching Job Applicants to Vacancies: An Empirical Model of Multi-Stage Hiring</a>
+<span class="paper-meta">With Robert Miller · Under review</span>
+</li>
+<li>
+<a class="paper-title" href="LessemSanders2026.pdf" rel="noopener noreferrer" target="_blank">The Effects of Family Structure on Children's Outcomes</a>
+<span class="paper-meta">With Carl Sanders · Under review</span>
+</li>
+<li>
+<a class="paper-title" href="ALTZ.pdf" rel="noopener noreferrer" target="_blank">The Consumer-Product Characteristic Project</a>
+<span class="paper-meta">With Laurence Ales, Chris Telmer, and Ariel Zetlin-Jones · Under review</span>
+</li>
+</ul>
+</div><div class="research-group">
+<h2>Published papers</h2>
+<ul class="paper-list">
+<li>
+<a class="paper-title" href="https://doi.org/10.1111/ecpo.12229" target="_blank" rel="noopener noreferrer">Do House Prices Affect Campaign Contributions?</a>
+<span class="paper-meta">With Sarah Niebler and Carly Urban · <em>Economics &amp; Politics</em>, 2023, 35(2): 629–660</span>
+</li>
+<li>
+<a class="paper-title" href="https://doi.org/10.1016/j.jmoneco.2020.03.001" target="_blank" rel="noopener noreferrer">How Do U.S. Visa Policies Affect Unauthorized Immigration?</a>
+<span class="paper-meta">With Brian Kovak · <em>Journal of Monetary Economics</em> (Carnegie-Rochester-NYU), 2020, 113: 92–108</span>
+</li>
+<li>
+<a class="paper-title" href="https://doi.org/10.1111/iere.12445" target="_blank" rel="noopener noreferrer">Immigrant Wage Growth in the United States: The Role of Occupational Upgrading</a>
+<span class="paper-meta">With Carl Sanders · <em>International Economic Review</em>, 2020, 61(2): 941–972</span>
+</li>
+<li>
+<a class="paper-title" href="https://doi.org/10.1016/j.euroecorev.2019.02.004" target="_blank" rel="noopener noreferrer">Immigrant Wages and Recessions: Evidence from Undocumented Mexicans</a>
+<span class="paper-meta">With Kayuna Nakajima · <em>European Economic Review</em>, 2019, 114: 92–115</span>
+</li>
+<li>
+<a class="paper-title" href="https://doi.org/10.1093/restud/rdx078" target="_blank" rel="noopener noreferrer">Mexico-U.S. Immigration: Effects of Wages and Border Enforcement</a>
+<span class="paper-meta"><em>Review of Economic Studies</em>, 2018, 85(4): 2353–2388</span>
+</li>
+<li>
+<a class="paper-title" href="https://doi.org/10.1111/ecoj.12296" target="_blank" rel="noopener noreferrer">Local Economic Growth from Primary Election Spending</a>
+<span class="paper-meta">With Carly Urban · <em>Economic Journal</em>, 2016, 126(597): 2147–2172</span>
+</li>
+<li>
+<a class="paper-title" href="https://doi.org/10.1561/100.00000009" target="_blank" rel="noopener noreferrer">The Political Orientation of Newspaper Endorsements in U.S. Elections, 1940–2002</a>
+<span class="paper-meta">With Stephen Ansolabehere and James Snyder · <em>Quarterly Journal of Political Science</em>, 2006, 1(4): 393–404</span>
+</li>
+</ul>
+</div><div class="research-group">
+<h2>Work in progress</h2>
+<ul class="paper-list">
+<li>
+<span class="paper-title">Creative Destruction Within Firms</span>
+<span class="paper-meta">With Paul Grieco and Matthias Kehrig</span>
+</li>
+<li>
+<span class="paper-title">Competitive Job Search: Evidence from Inside the Firm</span>
+<span class="paper-meta">With Robert Miller</span>
+</li>
+<li>
+<span class="paper-title">Whose Career Comes First? Joint Migration and Human Capital Investment Decisions</span>
+<span class="paper-meta">With Carl Sanders</span>
+</li>
+</ul>
+</div></div>
+</div>
+</section>
+</main>
+<footer>
+    © Rebecca Lessem · Carnegie Mellon University
+  </footer>
+</body>
+</html>
